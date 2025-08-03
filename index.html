@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Affilié - Votre Guide d'Achats</title>
+    <meta name="description" content="Découvrez les meilleurs produits Amazon sélectionnés par nos experts. Achetez en toute confiance avec nos recommandations.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="logo">
+                <h1>Amazon Affilié</h1>
+                <p>Vos achats intelligents</p>
+            </div>
+            <nav>
+                <button id="mobile-menu-btn">☰</button>
+                <ul id="main-menu">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#services">Recommandations</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Accueil -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Bienvenue sur Amazon Affilié</h2>
+                <p>Découvrez nos sélections des meilleurs produits Amazon, testés et approuvés par nos experts.</p>
+                <a href="#services" class="btn">Voir nos recommandations</a>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>À propos de nous</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Notre parcours</h3>
+                        <p>Nous sommes une équipe de passionnés du marketing digital et de la technologie avec plus de 10 ans d'expérience dans la recommandation de produits.</p>
+                        <h3>Notre expertise</h3>
+                        <ul>
+                            <li>Analyse approfondie des produits</li>
+                            <li>Tests en conditions réelles</li>
+                            <li>Comparatifs objectifs</li>
+                            <li>Conseils personnalisés</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="team.jpg" alt="Notre équipe" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Blog -->
+        <section id="blog" class="section">
+            <div class="container">
+                <h2>Derniers articles</h2>
+                <div class="blog-grid" id="blog-container">
+                    <!-- Les articles seront chargés dynamiquement en JS -->
+                </div>
+                <a href="#" class="btn">Voir tous les articles</a>
+            </div>
+        </section>
+
+        <!-- Section Services/Recommandations -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2>Nos recommandations</h2>
+                <div class="categories">
+                    <button class="category-btn active" data-category="all">Toutes catégories</button>
+                    <button class="category-btn" data-category="tech">Technologie</button>
+                    <button class="category-btn" data-category="home">Maison</button>
+                    <button class="category-btn" data-category="beauty">Beauté</button>
+                </div>
+                <div class="products-grid" id="products-container">
+                    <!-- Les produits seront chargés dynamiquement en JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contactez-nous</h2>
+                <div class="contact-content">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message:</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Envoyer</button>
+                    </form>
+                    <div class="contact-info">
+                        <h3>Informations de contact</h3>
+                        <p>Email: <a href="tantelydigital.com">contact@amazon-affilie.com</a></p>
+                        <p>Téléphone:0329673761</p>
+                        <h3>FAQ</h3>
+                        <div class="faq-item">
+                            <h4>Comment sont sélectionnés les produits?</h4>
+                            <p>Tous les produits sont testés par notre équipe ou sélectionnés selon des critères stricts de qualité et de rapport qualité-prix.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Gagnez-vous de l'argent avec mes achats?</h4>
+                            <p>Oui, nous touchons une petite commission via le programme d'affiliation Amazon sans que cela n'augmente votre prix d'achat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Amazon Affilié</h3>
+                    <p>Vos achats intelligents sur Amazon.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens utiles</h3>
+                    <ul>
+                        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="cookies.html">Politique des cookies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Réseaux sociaux</h3>
+                    <div class="social-links">
+                        <a href="#"><img src="facebook-icon.png" alt="Facebook"></a>
+                        <a href="#"><img src="twitter-icon.png" alt="Twitter"></a>
+                        <a href="#"><img src="instagram-icon.png" alt="Instagram"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Amazon Affilié. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
